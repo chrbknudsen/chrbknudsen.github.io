@@ -1,0 +1,144 @@
+---
+title: "Den store stegepandehypotese"
+subtitle: "Olli forklarer Dagmar mysteriet om bakken og sofaen."
+author: "Christian Knudsen"
+lang: da
+date: 2026-11-08
+format:
+  revealjs:
+    theme: simple
+    title-slide: false
+    slide-level: 1
+    transition: fade
+    controls: true
+    progress: true
+    slide-number: true
+    center: false
+    width: 1280
+    height: 720
+    margin: 0.06
+    min-scale: 0.25
+    max-scale: 1.3
+    css: styles.css
+    embed-resources: true
+execute:
+  echo: false
+---
+
+# Stegepanden, bakken og sofaen {.slide-cover}
+
+<div class="cols"><div class="left"><div class="eyebrow">OLLI FREMLÆGGER · SAG 001</div><div class="statement">Hvorfor flyttede Kristian en stegepande for at sidde bedre i sofaen?</div><p>En meget alvorlig undersøgelse af en ganske almindelig dag hos onklerne.</p></div><div class="right"><div class="art"><img src="fig/ensemble.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>Olli, onklerne og præcis to grønne ugler</span></div></div></div>
+
+---
+
+# Hovedpersonerne
+
+<div class="cols"><div class="left"><div class="card "><b>Onkel Kristian</b><p>Langt, glat, lyst hår. Har styr på sine egne handlinger – og en forklaring, som begynder midt i historien.</p></div><div class="card "><b>Onkel Christian</b><p>Kort, tæt gråsprængt hår, briller, skæg og tweed. Gift med Kristian. Trænet i daglig forvirring.</p></div></div><div class="right"><div class="art"><img src="fig/olli_forklarer.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>Olli og hans to nysgerrige assistenter</span></div></div></div>
+
+---
+
+# En besked i fælleschatten
+
+<div class="cols"><div class="left"><div class="chat"><b>Kristian</b><p>»Jeg har flyttet stegepanden, så jeg kan sidde lidt bedre i sofaen.«</p></div><div class="statement">Stegepande → ??? → sofa</div></div><div class="right"><div class="art"><img src="fig/ugler_diskuterer.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>De grønne ugler har rimelige spørgsmål</span></div></div></div>
+
+---
+
+# Stegepanden var ikke i sofaen
+
+<div class="cols"><div class="left"><div class="stack"><div>🍳 <b>Stegepanden</b></div><div class="arrow">↓ oven på</div><div>🟫 <b>Bakken</b></div><div class="arrow">↓ oven på</div><div>🧊 <b>Køleskabet</b></div></div></div><div class="right"><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle 1</b><span>»Hvorfor fortæller han så om sofaen?«</span></div></div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle 2</b><span>»Vi mangler vist noget mellemregning.«</span></div></div></div></div>
+
+---
+
+# Og køleskabet lå …
+
+<div class="cols"><div class="left"><div class="song"><small>FRIT EFTER »BLADET PÅ TRÆET«</small><p>Stegepanden på bakken,<br>bakken på køleskabet,<br>køleskabet laaaaangt<br>ude i skoven! ♫</p></div></div><div class="right"><div class="card "><b>Den geografiske udfordring</b><p>Køleskabet befinder sig faktisk i køkkenet. Ikke i skoven.</p></div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle</b><span>»Er det køleskabet eller forklaringen, der er helt i skoven?«</span></div></div></div></div>
+
+---
+
+# Reaktionerne
+
+<div class="cols"><div class="left"><div class="card cream"><b>Christian</b><p>Sender en GIF, hvor Cookie Monster tager sig til ansigtet.</p></div><div class="card "><b>Dagmar</b><p>»Jeg er lidt forvirret …«</p></div></div><div class="right"><div class="card "><b>Christian</b><p>»Hvis du kun er lidt forvirret, må du hjælpe mig. Jeg er meget forvirret … Også i dag …«</p></div><div class="card "><b>Dagmar</b><p>»Jeg er giga forvirret …«</p></div></div></div>
+
+---
+
+# Christian kender mønstret
+
+<div class="cols"><div class="left"><p class="large">Når Kristian begynder med en <strong>stegepande</strong> og slutter med en <strong>sofa</strong>, ved Christian, at en forklaring på flere trin er på vej.</p><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle</b><span>»Har Christian så lært at forstå Kristian?«</span></div></div><div class="answer">Olli: »Han har lært at genkende symptomerne.«</div></div><div class="right"><div class="art"><img src="fig/ensemble.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>En ganske almindelig dag i ægteskabet</span></div></div></div>
+
+---
+
+# Olli foreslår en rekonstruktion {.slide-divider}
+
+<div class="cols"><div class="left"><div class="eyebrow">VIDENSKABELIG METODE</div><div class="statement">Ingen sang. Ingen skov. Vi begynder ved begyndelsen.</div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle 1</b><span>»Det forekommer metodisk forsvarligt.«</span></div></div></div><div class="right"><div class="art"><img src="fig/olli_forklarer.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>Olli fremlægger sin plan</span></div></div></div>
+
+---
+
+# Trin 1 · En kold arbejdsdag
+
+<div class="cols"><div class="left"><div class="step">01</div><div class="statement">Kristian arbejdede hjemme. Det var køligt.</div><p>Han ville sidde med sin computer i sofaen under et tæppe.</p></div><div class="right"><div class="card "><b>Målet</b><p>Varm og behagelig arbejdsstilling.</p></div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle</b><span>»Indtil videre helt almindeligt.«</span></div></div></div></div>
+
+---
+
+# Trin 2 · Computeren skal stå på noget
+
+<div class="cols"><div class="left"><div class="step">02</div><div class="statement">En brun bakke ville gøre det mere behageligt at bruge computeren.</div><p>Den kunne ligge på skødet i sofaen.</p></div><div class="right"><div class="diagram"><div>💻<small>Computer</small></div><div class="arrow">↓</div><div>🟫<small>Brun bakke</small></div><div class="arrow">↓</div><div>🛋️<small>Sofa</small></div></div></div></div>
+
+---
+
+# Trin 3 · Bakken bor i køkkenet
+
+<div class="cols"><div class="left"><div class="step">03</div><div class="statement">Bakken ligger normalt oven på køleskabet.</div><p>Kristian skal altså ind i køkkenet og hente den.</p></div><div class="right"><div class="card "><b>Status</b><p>Alt ser fortsat ud til at være under kontrol.</p></div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle 2</b><span>»Hvor svært kan det være?«</span></div></div></div></div>
+
+---
+
+# Trin 4 · Her er stegepanden!
+
+<div class="cols"><div class="left"><div class="step">04</div><div class="statement">Oven på bakken ligger en stegepande.</div><p>Den skal flyttes, før bakken kan tages ned.</p></div><div class="right"><div class="stack"><div>🍳 <b>Stegepande</b></div><div class="arrow">↓ blokerer</div><div>🟫 <b>Bakke</b></div><div class="arrow">↓ står på</div><div>🧊 <b>Køleskab</b></div></div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle</b><span>»Aha! Her er den manglende forbindelse.«</span></div></div></div></div>
+
+---
+
+# Trin 5 · Mission fuldført
+
+<div class="cols"><div class="left"><div class="step">05</div><div class="statement">Stegepanden flyttes. Bakken frigøres. Computeren får støtte.</div><div class="answer">Kristian sidder nu varmt og godt i sofaen.</div></div><div class="right"><div class="art"><img src="fig/ugler_diskuterer.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>Nu begynder forklaringen at give mening</span></div></div></div>
+
+---
+
+# Den store stegepandehypotese {.slide-divider}
+
+<div class="cols"><div class="left"><div class="eyebrow">INTERNATIONALT SYMPOSIUM</div><div class="statement">En tværfaglig analyse af køkkenudstyr og ergonomisk sofaarbejde.</div><p>Olli fremlægger sine resultater for en sal fyldt med bebrillede geder i tweed.</p></div><div class="right"><div class="art"><img src="fig/olli_forklarer.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>Olli har forberedt sin forelæsning</span></div></div></div>
+
+---
+
+# Den kausale model
+
+<div class="causal"><div><em>🍳</em><b>Stegepanden</b><small>flyttes</small></div><strong>→</strong><div><em>🟫</em><b>Bakken</b><small>frigøres</small></div><strong>→</strong><div><em>💻</em><b>Computeren</b><small>understøttes</small></div><strong>→</strong><div><em>🛋️</em><b>Kristian</b><small>sidder bedre</small></div></div><div class="conclusion">Olli: »Det er ikke bare korrelation. Vi har en plausibel mekanisme!«</div>
+
+---
+
+# Spørgsmål fra salen
+
+<div class="cols"><div class="left"><div class="card "><b>Bebrillet ged i tweed</b><p>»Korrelation eller kausalitet?«</p></div><div class="card "><b>Olli</b><p>»Kausalitet. Stegepanden blokerede bakken.«</p></div></div><div class="right"><div class="card "><b>En anden ged</b><p>»Kan resultaterne reproduceres?«</p></div><div class="card "><b>Olli</b><p>»Det undersøger vi i en opfølgende undersøgelse.«</p></div></div></div>
+
+---
+
+# To dage senere … {.slide-divider}
+
+<div class="cols"><div class="left"><div class="eyebrow">OPFØLGENDE UNDERSØGELSE</div><div class="statement">Christian skal have morgenmad.</div><div class="alarm">Men bakken er VÆK!</div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle</b><span>»Så forsøgsudstyret er forsvundet?«</span></div></div></div><div class="right"><div class="art"><img src="fig/ensemble.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>Christian har grund til at være forvirret</span></div></div></div>
+
+---
+
+# Reproducerbarhedskrisen
+
+<div class="cols"><div class="left"><div class="card "><b>Observation</b><p>Bakken ligger ikke oven på køleskabet.</p></div><div class="card "><b>Forklaring</b><p>Kristian havde gemt den i stedet for at lægge den på plads.</p></div></div><div class="right"><div class="card "><b>Konsekvens</b><p>Christian kan ikke finde sin morgenmadsbakke.</p></div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle 2</b><span>»Det gør eksperimentet vanskeligt at gentage.«</span></div></div></div></div>
+
+---
+
+# Christians forvirringsmåler
+
+<div class="meter"><div><span>Kristian arbejder hjemme</span><strong class="ok">Rolig</strong></div><div><span>Stegepanden flyttes for sofaens skyld</span><strong class="warn">Forhøjet</strong></div><div><span>Køleskabet er langt ude i skoven</span><strong class="bad">Kritisk</strong></div><div><span>Forklaringen viser sig at give mening</span><strong class="ok">Kortvarig bedring</strong></div><div><span>Bakken mangler til morgenmad</span><strong class="bad">Tilbage til normalen</strong></div></div>
+
+---
+
+# Sagens konklusion {.slide-cover}
+
+<div class="cols"><div class="left"><div class="statement">Kristian er ikke (helt) ude i skoven.</div><p class="large">Men hans forklaringer kan være <b>laaaaangt ude i skoven!</b></p><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle 1</b><span>»Jeg forstår det faktisk nu.«</span></div></div><div class="owl-talk"><div class="owl-icon">🦉</div><div><b>Grøn ugle 2</b><span>»Men hvorfor blev bakken ikke lagt tilbage?«</span></div></div><div class="answer">Olli: »Det gør Christian heller ikke.«</div></div><div class="right"><div class="art"><img src="fig/ensemble.png" alt="Tegnet Olli, to grønne ugler, onkel Christian og onkel Kristian"><span>Sagen er opklaret. Næsten.</span></div></div></div>
