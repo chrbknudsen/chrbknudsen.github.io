@@ -88,3 +88,7 @@ Det kan tolkes som at mænd har langt færre raske leveår. Men World Economic F
 I [Dagens Pharma 2025](https://www.dagenspharma.dk/opinion/eu/er-der-brug-for-lovgivning-om-koensrepraesentation-i-kliniske-studier/) omtaler Jakob Wested, der det er en anekdotisk sandhed at medicin kun testes på raske hvide mænd. Det hævder han er faktuelt forkert. 
 
 Eksempelvis var der i 943 afprøvninger af medicin i EU mellem 2007 og 2017 46,7% kvinder og 53,3% mænd. Siden 1993 (altså de sidste `r as.numeric(substr(date(), 21, 24 ))-1993` år), har det været et krav at offentligt støttede kliniske studier skal have en ligelig kønsfordeling.
+
+[Debunking læringsstile.](https://psycnet.apa.org/record/2027-92582-001?doi=1)
+
+[Increasing self- and desired psychiatric diagnoses among emerging adults: Mixed-methods insights from clinical psychologists](https://www.sciencedirect.com/science/article/pii/S1697260025001188?fr=RR-1&ref=cra_js_challenge)
