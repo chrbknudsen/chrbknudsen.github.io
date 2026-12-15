@@ -1,0 +1,13 @@
+---
+title: "Verificer et billede"
+subtitle: "indsæt subtitle"
+author: "Christian Knudsen"
+visible: "false" # sæt til noget andet når oplægget/noten er færdigt
+categories:
+  - OSINT
+date: 2026-12-15
+toc: true
+image: ""
+---
+
+Noget sker i verden. Der dukker billeder op. Er de pålidelige?
