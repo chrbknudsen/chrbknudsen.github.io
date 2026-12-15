@@ -11,3 +11,5 @@ image: ""
 ---
 
 Noget sker i verden. Der dukker billeder op. Er de pålidelige?
+
+https://www.osintguide.com/en/tools/x-dupli-checker
